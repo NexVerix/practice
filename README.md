@@ -92,12 +92,12 @@ practice/
 
 * `base.html` → Layout, navbar, auth-based menu
 * Page-specific templates extend base
-* Sidebar included using `{% include %}`
+* Sidebar included using `&#123;% include %&#125;`
 
 ### Static Files
 
 * Centralized CSS folder
-* Each page loads its own CSS via `{% block extra_css %}`
+* Each page loads its own CSS via `&#123;% block extra_css %&#125;`
 
 ---
 
